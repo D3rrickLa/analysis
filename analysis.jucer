@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <JUCERPROJECT id="xVHD0H" name="analysis" projectType="audioplug" useAppConfig="0"
-              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1">
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" pluginFormats="buildVST3"
+              version="0.0.1" pluginVST3Category="Mastering,OnlyOfflineProcess,Tools">
   <MAINGROUP id="p1V4Wc" name="analysis">
     <GROUP id="{8AFC266B-46AE-B391-90E0-8DCF3A2FC499}" name="Source">
       <FILE id="hqWqDL" name="PluginProcessor.cpp" compile="1" resource="0"
